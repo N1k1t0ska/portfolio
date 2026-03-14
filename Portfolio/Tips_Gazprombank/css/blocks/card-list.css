@@ -1,0 +1,13 @@
+.card-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 32px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.card-list__item {
+    width: calc((100% - 96px) / 4);
+}
+

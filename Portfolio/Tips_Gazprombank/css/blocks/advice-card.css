@@ -1,0 +1,85 @@
+.advice-card {
+    display: flex;
+    flex-direction: column;
+    min-height: 480px;
+    height: 100%;
+    background-size: cover;
+    background-position: 50%;
+    padding: 20px 20px 32px;
+    border-radius: 12px;
+}
+
+.advice-card--benefits {
+    background-image: url(/images/card_banner-\ 1.jpg);
+}
+
+.advice-card--credit-rating {
+    background-image: url(/images/card_banner-\ 2.jpg);
+}
+
+.advice-card--gold {
+    background-image: url(/images/card_banner-\ 3.jpg);
+}
+
+.advice-card--tax-benefit {
+    background-image: url(/images/card_banner-\ 4.jpg);
+}
+
+.advice-card--SBP {
+    background-image: url(/images/card_banner-\ 5.jpg);
+}
+
+.advice-card--dismissal {
+    background-image: url(/images/card_banner-\ 6.jpg);
+}
+
+.advice-card--hidden-balance {
+    background-image: url(/images/card_banner-\ 7.jpg);
+}
+
+.advice-card--credit-load {
+    background-image: url(/images/card_banner-\ 8.jpg);
+}
+
+.advice-card__wrap {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+
+.advice-card__avatar {
+    border-radius: 100%;
+}
+
+.advice-card__text {
+    font-weight: 700;
+    font-size: 13px;
+    line-height: 16px;
+    color: #fff;
+
+}
+
+.advice-card__info-text {
+    margin: auto 0 0;
+}
+
+.advice-card__title {
+    font-weight: 700;
+    font-size: 20px;
+    line-height: 24px;
+    text-align: left;
+    color: #ffffff;
+    margin: auto 0 20px;
+}
+
+.advice-card__link {
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 20px;
+    text-align: center;
+    color: #ffffff;
+    background-color: #476BF0;
+    padding: 14px 0;
+    border-radius: 8px;
+}

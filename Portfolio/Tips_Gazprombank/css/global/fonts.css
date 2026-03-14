@@ -1,0 +1,23 @@
+@font-face {
+    font-family: 'Noto Sans';
+    src: url('../../fonts/NotoSans-Bold.woff') format('woff'),
+        url('/fonts/NotoSans-Bold.woff2') format('woff2');
+    font-style: Bold;
+    font-weight: 700;
+}
+
+@font-face {
+    font-family: 'Noto Sans';
+    src: url('/fonts/NotoSans-Medium.woff') format('woff'),
+        url('/fonts/NotoSans-Medium.woff2') format('woff2');
+    font-style: Medium;
+    font-weight: 500;
+}
+
+@font-face {
+    font-family: 'Noto Sans';
+    src: url('/fonts/NotoSans-Regular.woff') format('woff'),
+        url('/fonts/NotoSans-Regular.woff2') format('woff2');
+    font-style: Regular;
+    font-weight: 400;
+}
